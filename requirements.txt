@@ -1,0 +1,4 @@
+kafka-python
+pyspark==4.2.0
+psycopg2-binary
+python-dotenv
