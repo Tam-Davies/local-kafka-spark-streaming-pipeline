@@ -1,0 +1,6 @@
+#!/home/Tam-Davies/DataEngineering/local-kafka-spark-streaming-pipeline/venv/bin/python3.12
+import sys
+from watchdog.watchmedo import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
